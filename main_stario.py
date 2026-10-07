@@ -48,7 +48,7 @@ SEARCH_MIN_CHARS = 2
 SEARCH_MAX_RESULTS = 100
 
 SERVER_HOST = "127.0.0.1"
-SERVER_PORT = 8001
+SERVER_PORT = 8002  # server nginx (:8084) proxies here
 
 # ORP (Optimal Recognition Point) word-length thresholds
 ORP_THRESHOLDS = [(1, 0), (5, 1), (9, 2), (13, 3)]

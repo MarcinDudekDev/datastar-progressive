@@ -9,6 +9,6 @@ dependencies = [
     "httpx>=0.28.1",
     "jinja2>=3.1.6",
     "psutil>=7.2.1",
-    "stario>=2.0.1",
+    "stario==2.0.1",  # later releases dropped RichTracer, which main_stario.py imports
     "yfinance>=1.0",
 ]
